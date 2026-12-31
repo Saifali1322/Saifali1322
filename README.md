@@ -44,4 +44,4 @@ A 33-second film with no camera and no stock footage. Three.js draws every frame
 | [Agency system](projects/agency-system.md) | A lighter production board for small agencies, with approval links for their clients. |
 | Cricket club app | Fixtures, availability, squad selection and chat for a local club. React, TypeScript and Supabase. Private code. |
 
-Relay, Pulse and the agency system are private because they were built for working businesses. Their screenshots use made-up clients and people.
+Relay and Pulse are private because they were built for a working business, and the agency system because it's a Swifted Labs product. All three sets of screenshots use made-up clients and people.
